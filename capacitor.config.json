@@ -1,0 +1,7 @@
+{
+  "appId": "com.tgbot.manager",
+  "appName": "Telegram Bot Manager",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#0f172a" }
+}
